@@ -1,0 +1,7 @@
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoTransporte\bin\Debug\ProjetoTransporte.exe.config
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoTransporte\bin\Debug\ProjetoTransporte.exe
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoTransporte\bin\Debug\ProjetoTransporte.pdb
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoTransporte\obj\Debug\ProjetoTransporte.csproj.AssemblyReference.cache
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoTransporte\obj\Debug\ProjetoTransporte.csproj.CoreCompileInputs.cache
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoTransporte\obj\Debug\ProjetoTransporte.exe
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoTransporte\obj\Debug\ProjetoTransporte.pdb
